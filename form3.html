@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Step 3: Your Review</title>
+</head>
+<body>
+
+  <center>
+    <!-- Navigation Tabs -->
+    <table border="1" width="70%" cellspacing="0" cellpadding="8">
+      <tr>
+        <td bgcolor="#90ee90"><b>Step 1: Account</b></td>
+        <td bgcolor="#90ee90"><b>Step 2: Personal Details</b></td>
+        <td bgcolor="#7aa5d2"><b>Step 3: Your Review</b></td>
+      </tr>
+    </table>
+
+    <br>
+
+    <!-- Review Form -->
+    <fieldset style="width:60%;">
+      <legend><b>Your Review</b></legend>
+
+      <form action="thankyou.html" method="post">
+        <label>How did you hear about us?</label><br>
+        <select name="source" required>
+          <option value="">-- Select Option --</option>
+          <option value="friends">Friends/Family</option>
+          <option value="socialmedia">Social Media</option>
+          <option value="ads">Advertisements</option>
+          <option value="other">Other</option>
+        </select>
+        <br><br>
+
+        <label>Would you recommend us to others?</label><br>
+        <input type="radio" name="recommend" value="yes" required> Yes
+        <input type="radio" name="recommend" value="no"> No
+        <br><br>
+
+        <label>Write your review:</label><br>
+        <textarea name="review" rows="5" cols="52" placeholder="Write your feedback here..." required></textarea>
+        <br><br>
+
+        <!-- Back and Submit Buttons -->
+        <a href="form2.html">
+          <img src="/images/back.png" alt="Back" width="100" height="40">
+        </a>
+
+        <a href="thankyou.html">
+        <img src="/images/submit.png" alt="Submit Icon" width="100" height="40"></a>
+      </form>
+    </fieldset>
+  </center>
+
+</body>
+</html>
